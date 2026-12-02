@@ -7,9 +7,9 @@
 ## Subnets
 | Name      | CIDR        | Type    | AZ        |
 |-----------|-------------|---------|-----------|
-| public-a  | 10.0.1.0/24 | Public  | AZ a      |
-| private-a | 10.0.2.0/24 | Private | AZ a      |
-| private-b | 10.0.3.0/24 | Private | AZ b      |
+| public-a  | 10.0.1.0/24 | Public  | eu-north-1a |
+| private-a | 10.0.2.0/24 | Private | eu-north-1a |
+| private-b | 10.0.3.0/24 | Private | eu-north-1b |
 
 ## Routing
 - public-rt: 0.0.0.0/0 -> internet gateway (health-monitor-igw), associated with public-a
